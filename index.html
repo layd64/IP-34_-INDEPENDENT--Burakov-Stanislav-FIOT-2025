@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Самостійна робота №1. Бураков Станіслав ІП-34</title>
+<link rel="icon" href="favicon.ico">
+</head>
+<body>
+
+<header>
+<h1>Самостійна робота №1</h1>
+<h2>Бураков Станіслав ІП-34</h2>
+<nav>
+<p>Навігація по темах:</p>
+<ul>
+<li><a href="#t2_1">2.1 Що таке HTML?</a></li>
+<li><a href="#t2_2">2.2 Редактори коду та IDE</a></li>
+<li><a href="#t2_3">2.3 Основні приклади</a></li>
+<li><a href="#t2_4">2.4 Елементи</a></li>
+<li><a href="#t2_5">2.5 Атрибути</a></li>
+<li><a href="#t2_6">2.6 Параграфи</a></li>
+<li><a href="#t2_7">2.7 Посилання</a> — <a href="#t2_7_1">різні стани</a>, <a href="#t2_7_2">закладки</a></li>
+<li><a href="#t2_8">2.8 Зображення</a> — <a href="#t2_8_1">карта</a>, <a href="#t2_8_2">фон</a>, <a href="#t2_8_3">picture</a>, <a href="#t2_8_4">favicon</a></li>
+<li><a href="#t2_9">2.9 Таблиці</a></li>
+<li><a href="#t2_10">2.10 Списки</a></li>
+<li><a href="#t3_1">3 Форми</a></li>
+<li><a href="#top">До початку</a></li>
+ </ul>
+</nav>
+</header>
+
+<main id="top">
+
+<section id="t2_1">
+<h2>2.1 Що таке HTML?</h2>
+<p>HTML — мова розмітки для створення структури веб-сторінок. Нижче — мінімальний документ:</p>
+<pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+ &lt;head&gt;&lt;title&gt;Назва&lt;/title&gt;&lt;/head&gt;
+ &lt;body&gt;Вміст сторінки&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+</section>
+
+<section id="t2_2">
+<h2>2.2 HTML Редактори коду та IDE</h2>
+<p>Писати HTML можна в будь-якому текстовому редакторі або IDE. Приклад простого файлу: <code>index.html</code>.</p>
+</section>
+
+<section id="t2_3">
+<h2>2.3 HTML Основні приклади</h2>
+<h3>Заголовок</h3>
+<h4>Це підзаголовок</h4>
+<p>Це параграф з <strong>жирним</strong> та <em>курсивним</em> текстом.</p>
+<p>Рядок з розривом<br>після цього місця.</p>
+</section>
+
+<section id="t2_4">
+<h2>2.4 HTML Елементи</h2>
+<p>Елемент має відкриваючий і закриваючий теги, наприклад: <code>&lt;p&gt;...&lt;/p&gt;</code>.</p>
+<div>
+ <p>Це абзац всередині <code>&lt;div&gt;</code>.</p>
+</div>
+</section>
+
+<section id="t2_5">
+<h2>2.5 HTML Атрибути</h2>
+<p>Атрибути додають додаткову інформацію до елементів. Наприклад: <code>&lt;a href="https://example.com" target="_blank" title="Приклад"&gt;Посилання&lt;/a&gt;</code></p>
+<p><a href="https://example.com" target="_blank" title="Відкриється в новій вкладці">Відкрити example.com</a></p>
+</section>
+
+<section id="t2_6">
+<h2>2.6 HTML Параграфи</h2>
+<p>Параграф 1. Браузер автоматично додає відступи між параграфами.</p>
+<p>Параграф 2. Непотрібно додавати зайві пробіли — браузер згортає їх.</p>
+<p>Попередньо відформатований текст:</p>
+<pre>
+Лінія 1
+  Лінія 2 (з відступом)
+Лінія 3
+</pre>
+</section>
+
+<section id="t2_7">
+<h2>2.7 HTML Посилання</h2>
+<p><a href="https://w3schoolsua.github.io/html/html_links.html">Зовнішнє посилання на довідник</a></p>
+<p><a href="#t2_10">Внутрішнє посилання на секцію списків</a></p>
+</section>
+
+<section id="t2_7_1">
+<h3>2.7.1 Посилання — різні стани (демо без стилів)</h3>
+<p>Відвідані/не відвідані/активні стани за замовчуванням демонструються браузером.</p>
+</section>
+
+<section id="t2_7_2">
+<h3>2.7.2 Посилання — закладки</h3>
+<p>Приклад: перехід на початок сторінки — <a href="#top">До початку</a>.</p>
+</section>
+
+<section id="t2_8">
+<h2>2.8 HTML Зображення</h2>
+<p>Звичайне зображення з альтернативним текстом:</p>
+<img src="flower.webp" alt="Зразок 150x150" width="150" height="150">
+</section>
+
+<section id="t2_8_1">
+<h3>2.8.1 Карта зображень</h3>
+<p>Натисніть на різні частини зображення (Ліва зона надсилає до пункту 2.9, права до пункту 2.10):</p>
+<img src="flower.webp" alt="Карта" usemap="#demoMap" width="300" height="150">
+<map name="demoMap">
+ <area shape="rect" coords="0,0,150,150" href="#t2_9" alt="Ліва зона">
+ <area shape="rect" coords="150,0,300,150" href="#t2_10" alt="Права зона">
+</map>
+</section>
+
+<section id="t2_8_3">
+<h3>2.8.3 Елемент &lt;picture&gt;</h3>
+<picture>
+ <source srcset="rose.jpg" media="(min-width: 600px)">
+ <img src="flower.webp" alt="Адаптивне зображення">
+</picture>
+</section>
+
+<section id="t2_8_4">
+<h3>2.8.4 Favicon</h3>
+<p>Цей документ підключає фавікон через <code>&lt;link rel="icon" href="favicon.ico"&gt;</code>.</p>
+</section>
+
+<section id="t2_9">
+<h2>2.9 HTML Таблиці</h2>
+<table>
+ <caption>Проста таблиця</caption>
+ <tr>
+  <th>Ім'я</th>
+  <th>Вік</th>
+ </tr>
+ <tr>
+  <td>Анна</td>
+  <td>22</td>
+ </tr>
+ <tr>
+  <td>Іван</td>
+  <td>25</td>
+ </tr>
+</table>
+
+<h3>2.9.2 Розмір таблиці</h3>
+<table width="300">
+ <tr><td>Комірка A</td><td>Комірка B</td></tr>
+</table>
+
+<h3>2.9.3 Заголовки таблиць</h3>
+<table>
+ <thead>
+  <tr><th>Місто</th><th>Країна</th></tr>
+ </thead>
+ <tbody>
+  <tr><td>Київ</td><td>Україна</td></tr>
+  <tr><td>Варшава</td><td>Польща</td></tr>
+ </tbody>
+</table>
+
+<h3>2.9.4 Padding & Spacing</h3>
+<p>Внутрішні відступи комірок та відстань між ними зазвичай контролюються CSS або атрибутами застарілих версій HTML.</p>
+
+<h3>2.9.5 Colspan & Rowspan</h3>
+<table border="1">
+ <tr>
+  <th>Пн</th>
+  <th>Вт</th>
+  <th>Ср</th>
+ </tr>
+ <tr>
+  <td colspan="2">Подія (Пн-Вт)</td>
+  <td>Звичайно</td>
+ </tr>
+ <tr>
+  <td rowspan="2">Блок на 2 рядки</td>
+  <td>Клітинка</td>
+  <td>Клітинка</td>
+ </tr>
+ <tr>
+  <td>Клітинка</td>
+  <td>Клітинка</td>
+ </tr>
+</table>
+
+<h3>2.9.6 Стилізація таблиць</h3>
+<p>Стилізація (зебра, межі, наведення) виконується CSS. Тут — опис без CSS.</p>
+
+<h3>2.9.7 Група стовпців (colgroup)</h3>
+<table>
+ <colgroup>
+  <col span="1">
+  <col span="1">
+ </colgroup>
+ <tr><th>Стаття</th><th>Ціна</th></tr>
+ <tr><td>Книга</td><td>200</td></tr>
+ <tr><td>Зошит</td><td>40</td></tr>
+ </table>
+</section>
+
+<section id="t2_10">
+<h2>2.10 HTML Списки</h2>
+<h3>2.10.1 Невпорядкований список (ul)</h3>
+<ul>
+ <li>Елемент 1</li>
+ <li>Елемент 2</li>
+ <li>Елемент 3</li>
+</ul>
+
+<h3>2.10.2 Впорядкований список (ol)</h3>
+<ol>
+ <li>Крок 1</li>
+ <li>Крок 2</li>
+ <li>Крок 3</li>
+</ol>
+
+<h3>2.10.3 Інші списки (dl)</h3>
+<dl>
+ <dt>HTML</dt>
+ <dd>Мова розмітки гіпертексту</dd>
+ <dt>URL</dt>
+ <dd>Єдиний локатор ресурсів</dd>
+</dl>
+</section>
+
+<section id="t3_1">
+<h2>3. Форми</h2>
+
+<h3>3.1 HTML Форми</h3>
+<form action="#" method="get">
+ <label for="fname">Ім'я:</label>
+ <input id="fname" name="fname" type="text">
+ <input type="submit" value="Надіслати">
+</form>
+
+<h3>3.1.1 Атрибути форми</h3>
+<form action="#" method="post" target="_self" autocomplete="on" novalidate>
+ <p>Ця форма має атрибути: action, method, target, autocomplete, novalidate.</p>
+ <input name="email" type="email" placeholder="email">
+ <button type="submit">Відправити</button>
+</form>
+
+<h3>3.1.2 Елементи форми</h3>
+<form>
+ <fieldset>
+  <legend>Контакти</legend>
+  <label>Ім'я: <input type="text" name="name"></label>
+  <label>Повідомлення:<br><textarea name="msg" rows="3" cols="30"></textarea></label>
+  <label>Місто:
+   <select name="city">
+    <option value="kyiv">Київ</option>
+    <option value="lviv">Львів</option>
+   </select>
+  </label>
+ </fieldset>
+</form>
+
+<h3>3.1.3 Типи вводу</h3>
+<form>
+ <input type="text" placeholder="text">
+ <input type="password" placeholder="password">
+ <input type="email" placeholder="email">
+ <input type="number" placeholder="number">
+ <input type="date">
+ <input type="checkbox" id="c1"><label for="c1">Приймаю</label>
+ <input type="radio" id="r1" name="grp" value="a"><label for="r1">Варіант A</label>
+ <input type="radio" id="r2" name="grp" value="b"><label for="r2">Варіант B</label>
+ <input type="file">
+ <input type="range" min="0" max="10" value="5">
+ <input type="color" value="#ff0000">
+ <button type="submit">OK</button>
+</form>
+
+<h3>3.1.4 Атрибути вводу</h3>
+<form>
+ <input type="text" value="read only" readonly>
+ <input type="text" placeholder="обов'язкове" required>
+ <input type="text" placeholder="мін 3, макс 8" minlength="3" maxlength="8">
+ <input type="number" min="1" max="10" step="1" value="3">
+ <input type="text" pattern="[A-Za-z]+" title="Тільки латинські літери">
+</form>
+
+<h3>3.1.5 Атрибути Input форми (form, formaction, formenctype, formmethod, formnovalidate, formtarget)</h3>
+<form id="outerForm" action="#" method="post"></form>
+<input type="text" name="outside" form="outerForm" placeholder="Поле поза формою, але належить їй">
+<button type="submit" form="outerForm" formaction="#" formmethod="get">Надіслати GET</button>
+<button type="submit" form="outerForm" formnovalidate>Без валідації</button>
+<button type="submit" form="outerForm" formtarget="_blank">У новій вкладці</button>
+
+</section>
+
+</main>
+
+<footer>
+
+</footer>
+
+</body>
+</html>
+
